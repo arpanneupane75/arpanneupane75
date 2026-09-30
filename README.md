@@ -19,67 +19,105 @@
 </p>
 
 ---
+---
 
 ## About Me
 
-I am a **data-driven problem solver** with a strong passion for developing and deploying **impactful AI systems**. My expertise spans complex data science (Machine Learning, NLP, Computer Vision) and robust full-stack engineering, allowing me to build scalable, real-world applications.
+I am a **Computer Engineering graduate and AI/ML developer** focused on building practical, production-oriented intelligent systems. My work spans **Machine Learning, NLP, Computer Vision, Generative AI, RAG, and AI Agents**, combined with backend and full-stack development.
 
--   🎓 **B.E. Computer Engineering**, IOE Nepal
--   🔍 **Researcher** focused on NLP, OCR, and applied AI
--   🌱 **Exploring:** Generative AI and advanced LLM fine-tuning techniques
--   🛠 **Objective:** To transform raw datasets into actionable insights and intelligent systems
--   🌍 **Advocate:** For tech education in underserved rural communities
+* 🎓 **B.E. Computer Engineering**, IOE, Nepal
+* 🤖 **AI/ML Developer** focused on applied AI and intelligent systems
+* 🔬 **Research Interests:** NLP, Computer Vision, OCR, RAG, Generative AI, and AI Agents
+* 🌱 **Currently Exploring:** LLM applications, Agentic AI, RAG systems, and model fine-tuning
+* 🛠 **Focus:** Building scalable AI systems from research concepts to deployable applications
+* 🌍 **Advocate:** Technology and computer education in underserved communities
 
 ---
 
 ## Technical Skills
 
-My technical stack is comprehensive, covering core programming, advanced AI/ML, data management, and full-stack development.
+My technical stack covers **AI/ML, Generative AI, data science, backend development, deployment, and modern AI application engineering**.
 
 ### Languages
+
 <p>
   <img src="https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
-  <img src="https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white" alt="R Language"/>
+  <img src="https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white" alt="R"/>
 </p>
 
-### AI/ML Frameworks & Libraries
+### AI / Machine Learning
+
 <p>
-  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow"/>
   <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch"/>
-  <img src="https://img.shields.io/badge/OpenCV-293E59?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV"/>
+  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow"/>
   <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white" alt="Scikit-learn"/>
-  <img src="https://img.shields.io/badge/Hugging%20Face-FFD21C?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face Transformers"/>
+  <img src="https://img.shields.io/badge/Hugging%20Face-FFD21C?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face"/>
+  <img src="https://img.shields.io/badge/OpenCV-293E59?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV"/>
 </p>
 
-### Data Management & Visualization
+### Generative AI / LLM / Agents
+
+<p>
+  <img src="https://img.shields.io/badge/LangChain-111111?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain"/>
+  <img src="https://img.shields.io/badge/AutoGen-5C5CFF?style=for-the-badge&logo=microsoft&logoColor=white" alt="AutoGen"/>
+  <img src="https://img.shields.io/badge/CrewAI-111111?style=for-the-badge&logoColor=white" alt="CrewAI"/>
+  <img src="https://img.shields.io/badge/RAG-4B5563?style=for-the-badge&logoColor=white" alt="Retrieval Augmented Generation"/>
+  <img src="https://img.shields.io/badge/LLM%20Applications-7C3AED?style=for-the-badge&logoColor=white" alt="LLM Applications"/>
+</p>
+
+**Areas:** RAG, Agentic AI, Prompt Engineering, Embeddings, Vector Search, Query Transformation, Reranking, Context Management, LLM Evaluation, Fine-tuning, LoRA, QLoRA, PEFT
+
+### AI / Data Libraries
+
 <p>
   <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"/>
   <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/>
   <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=matplotlib&logoColor=white" alt="Matplotlib"/>
   <img src="https://img.shields.io/badge/Seaborn-46B8B8?style=for-the-badge&logo=seaborn&logoColor=white" alt="Seaborn"/>
-  <img src="https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite"/>
-  <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB"/>
+  <img src="https://img.shields.io/badge/Sentence%20Transformers-FFCC00?style=for-the-badge&logoColor=black" alt="Sentence Transformers"/>
 </p>
 
-### Web & Deployment
+### Backend & Web Development
+
 <p>
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI"/>
   <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" alt="Django"/>
   <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React"/>
   <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js"/>
-  <img src="https://img.shields.io/badge/REST%20APIs-005C97?style=for-the-badge&logo=rest-api&logoColor=white" alt="REST APIs"/>
-  <img src="https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Azure"/>
+  <img src="https://img.shields.io/badge/REST%20APIs-005C97?style=for-the-badge&logoColor=white" alt="REST APIs"/>
   <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit"/>
 </p>
 
-### Tools & Version Control
+### Databases & Vector Stores
+
 <p>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
-  <img src="https://img.shields.io/badge/LangChain-111111?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain"/>
+  <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB"/>
+  <img src="https://img.shields.io/badge/ChromaDB-5A67D8?style=for-the-badge&logoColor=white" alt="ChromaDB"/>
+  <img src="https://img.shields.io/badge/Pinecone-000000?style=for-the-badge&logoColor=white" alt="Pinecone"/>
+  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis"/>
+  <img src="https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite"/>
 </p>
 
+### Cloud, MLOps & Deployment
+
+<p>
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
+  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" alt="Kubernetes"/>
+  <img src="https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Azure"/>
+  <img src="https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white" alt="MLflow"/>
+  <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions"/>
+</p>
+
+### Tools & Version Control
+
+<p>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+</p>
 
 ---
+
 ---
 ## 🌟 Featured Projects
 
@@ -87,6 +125,9 @@ These projects highlight my expertise in **AI, machine learning, and full-stack 
 
 | Project | Tech Stack | Key Contributions |
 | :------------------------------------------ | :--------------------------------------------- | :--------------------------------------------------------------------------------------------------------------------------------------- |
+| **[EnterpriseRAG – Multi-Stage Conversational RAG System](https://github.com/arpanneupane75/Enterprise-ai)** | `Python`, `LangChain`, `FastAPI`, `Streamlit`, `ChromaDB`, `Sentence Transformers`, `CrossEncoder`, `Groq`, `RAGAS` | - Built an end-to-end multi-stage **RAG system** for enterprise document question answering with grounded responses and source attribution. <br> - Implemented document chunking, dense vector retrieval, query transformation, **CrossEncoder reranking**, and context expansion. <br> - Used ChromaDB with `all-MiniLM-L6-v2` embeddings and `ms-marco-MiniLM-L-6-v2` for reranking. <br> - Integrated Groq `openai/gpt-oss-120b` for structured, evidence-grounded answer generation. <br> - Added **conversational RAG** with context-aware follow-up questions and conversation history. <br> - Exposed the system through a FastAPI REST API and interactive Streamlit interface. <br> - Evaluated retrieval using a 14-question benchmark achieving **100% Hit@1, 100% Hit@3, and 1.000 MRR**, with RAGAS evaluation using Faithfulness, Answer Relevancy, Context Precision, and Context Recall. |
+| **[MarketMind-AI – Multi-Agent Financial Research Platform](https://github.com/arpanneupane75/MarketMind-AI)** | `Python`, `CrewAI`, `Google Gemini`, `Streamlit`, `Docker` | - Built a multi-agent AI platform for financial market research and analysis. <br> - Designed specialized AI agents for research, market analysis, and financial insights using **CrewAI**. <br> - Integrated Google Gemini models with agent-based task orchestration and tool usage. <br> - Developed an interactive Streamlit interface for accessing AI-generated market insights. <br> - Containerized the application with **Docker** for reproducible deployment. |
+| **[ResearchMate – AI Research Assistant](https://github.com/arpanneupane75/ResearchMate)** | `Python`, `AutoGen`, `Gemini 2.5 Flash`, `Tavily`, `Streamlit`, `Docker` | - Built an AI-powered **research assistant** for multi-step web research and information synthesis. <br> - Implemented an agent-based workflow using **AutoGen** with Gemini 2.5 Flash for reasoning and task orchestration. <br> - Integrated **Tavily Web Search** for retrieving relevant and up-to-date information. <br> - Designed the workflow to research a topic, gather information, and generate consolidated research responses. <br> - Developed an interactive **Streamlit interface** for submitting research queries and viewing results. <br> - Containerized the application with **Docker** for reproducible deployment. |
 | **[Customer Churn Prediction MLOps Platform](https://github.com/arpanneupane75/churn-prediction-mlops)** | `Python`, `FastAPI`, `Scikit-learn`, `XGBoost`, `MLflow`, `Docker`, `Kubernetes`, `Prometheus`, `Grafana`, `GitHub Actions` | - Built an end-to-end **MLOps platform** for customer churn prediction with automated model training, experiment tracking, and production-ready model serving. <br> - Developed a **FastAPI** inference service with request validation, prediction logging, Prometheus metrics, and health monitoring. <br> - Implemented **MLflow** experiment tracking and compared multiple machine learning models including Logistic Regression, Random Forest, Gradient Boosting, and XGBoost. <br> - Containerized the application using **Docker** and deployed it locally on **Kubernetes** with readiness and liveness probes. <br> - Integrated **Prometheus** and **Grafana** for real-time API monitoring, latency tracking, request metrics, and feature drift visualization. <br> - Built an automated **GitHub Actions CI/CD** pipeline for code quality checks, testing, Docker image creation, and publishing images to GitHub Container Registry (GHCR). <br> - Documented the complete system with architecture diagrams, ADRs, deployment guides, monitoring documentation, and retraining workflow for production-ready MLOps practices. |
 | **[SecureNet-Check – Phishing & Malicious URL Detection](https://github.com/arpanneupane75/SecureNet-Check)** | `Python`, `Flask`, `scikit-learn`, `NumPy`, `HTML/CSS` | - Developed a web application for detecting phishing and malicious URLs. <br> - Extracted 21 lexical features from URLs for machine learning prediction. <br> - Implemented a Random Forest model for accurate detection, including zero-day attacks. <br> - Delivered an interactive, user-friendly web interface. |
 | **[Nepali AI Studio: Speech to Text + Summarization](https://github.com/arpanneupane75/Nepali-AI-Studio)** | `Python`, `Streamlit`, `PyTorch`, `Hugging Face Transformers`, `Sounddevice`, `Soundfile`, `Librosa` | - Built a full-stack web app for real-time Nepali speech-to-text transcription and summarization. <br> - Integrated pre-trained ASR and summarization models. <br> - Supported audio recording, file upload, and interactive UI with session management. |
