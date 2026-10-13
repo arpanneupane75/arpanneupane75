@@ -66,7 +66,17 @@ My technical stack covers **AI/ML, Generative AI, data science, backend developm
   <img src="https://img.shields.io/badge/LLM%20Applications-7C3AED?style=for-the-badge&logoColor=white" alt="LLM Applications"/>
 </p>
 
-**Areas:** RAG, Agentic AI, Prompt Engineering, Embeddings, Vector Search, Query Transformation, Reranking, Context Management, LLM Evaluation, Fine-tuning, LoRA, QLoRA, PEFT
+**Areas:**
+
+🧠 **LLM Engineering:** Prompt Engineering, Fine-Tuning, SFT, LoRA, QLoRA, PEFT
+
+🔎 **RAG & Retrieval:** Embeddings, Vector Search, Semantic Search, Query Transformation, Reranking
+
+🤖 **Agentic AI:** AI Agents, Multi-Agent Systems, Tool Calling, MCP
+
+📚 **Context & Memory:** Context Engineering, Conversation Memory, Knowledge Retrieval
+
+📊 **Evaluation:** LLM Evaluation, LLM-as-a-Judge, Retrieval Evaluation, Response Quality Assessment
 
 ### AI / Data Libraries
 
